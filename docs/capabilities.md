@@ -1,4 +1,6 @@
-## Currently implemented and verified
+## Capability status
+
+This document separates implemented code, verified behavior, owner acceptance, and research proposals. These labels are not interchangeable: code present in an isolated candidate does not establish that it is active in the canonical runtime, and a passing synthetic fixture does not establish generalization to live use. See the roadmap for the current hold and authorization gates.
 
 ## Research areas
 
